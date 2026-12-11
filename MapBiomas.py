@@ -4,7 +4,7 @@ import requests
 import time
 from pathlib import Path
 """
-Pré-requisitos no seu ambiente Kubuntu
+Pré-requisitos no seu ambiente 
 Ter um projeto no Google Cloud Platform com a API do Earth Engine ativada.
 
 Instalar a biblioteca: pip install earthengine-api
@@ -13,7 +13,7 @@ Autenticar via terminal: earthengine authenticate
 """
 
 def exportar_mapbiomas_rio_doce(aguardar_conclusao=True):
-    ee.Initialize(project='rjprocult')
+    ee.Initialize(project='rjprocult') # mude para o seu projeto
     print("Conectando ao catálogo do MapBiomas no Google Earth Engine...")
     
     # 2. Definir a Região de Interesse (ROI) da Bacia do Rio Doce.
