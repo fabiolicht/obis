@@ -201,21 +201,21 @@ class MapBiomasProvider(ProvedorBusca):
 class SiBBrDadosProvider(ColetorGenericoProvider):
     nome = "SiBBr - Portal de Dados (Ocorrências/Coleções)"
     script = "sibbr_dados"
-    arquivo_script = "SiBBr_json.py"
+    arquivo_script = "ColetorSiBBr.py"
     classe_coletor = "ColetorSiBBrOcorrencias"
 
 
 class SiBBrListasProvider(ColetorGenericoProvider):
     nome = "SiBBr - Listas de Espécies"
     script = "sibbr_listas"
-    arquivo_script = "SiBBr_json.py"
+    arquivo_script = "ColetorSiBBr.py"
     classe_coletor = "ColetorSiBBrListas"
 
 
 class GbifProvider(ColetorGenericoProvider):
     nome = "GBIF (Occurrences, Taxa, Datasets, Publishers, Articles)"
     script = "gbif"
-    arquivo_script = "GBIF_json.py"
+    arquivo_script = "ColetorGBIF.py"
     classe_coletor = "ColetorGBIF"
 
 
